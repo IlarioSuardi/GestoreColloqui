@@ -40,7 +40,6 @@ public class Colloquio{
     }
 
     public String toString() {
-        return "Colloquio (nomeAlunno= " + nomeAlunno + ", nomeGenitore= " + nomeGenitore + ", classe= " + classe + ")";
+        return "Colloquio (nomeAlunno: " + nomeAlunno + ", nomeGenitore: " + nomeGenitore + ", classe: " + classe + ")";
     }
 }
-
